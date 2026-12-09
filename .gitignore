@@ -1,0 +1,53 @@
+# =============================================================================
+# AULA S75 Pro Hub — Clean & DMCA-Safe .gitignore
+# =============================================================================
+# Keep trackable:
+#   assets/logo.png, assets/logo.ico, assets/github_icon.png,
+#   firmware_patcher/s75_patch.c, firmware_patcher/README_FIRMWARE.md,
+#   README.md, LICENSE, requirements.txt, build_exe.py, main.py, aula_hub/, tests/
+
+# Proprietary vendor firmware, drivers, and configs (NEVER commit to git)
+data/vendor_firmware/
+vendor_driver_24g_fixed/
+data/config.xml.bak
+data/config_patched.xml
+apply_24g_fix_program_files.bat
+
+# Local ARM toolchain & generated firmware build outputs
+tools/
+firmware_out/
+
+# Local runtime stats & user data
+data/flash_stats.json
+data/casino_stats.json
+
+# Compiled firmware & executable binaries
+# NOTE: Release executables (AULA_S75_Pro_Hub.exe) are distributed via GitHub Releases,
+# never committed to the git repository.
+*.bin
+*.hex
+*.elf
+*.exe
+
+# PyInstaller / packaging artifacts
+build/
+dist/
+*.spec
+
+# Python caches, virtual environments, test artifacts, and logs
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+*.log
+STATUS_REPORT.md
+
+# Temporary / OS / IDE files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
